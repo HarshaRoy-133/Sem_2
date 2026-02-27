@@ -1,0 +1,349 @@
+/* ==================== EVENT DETAILS CONTAINER ==================== */
+.event-details-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: calc(100vh - 70px);
+  animation: fadeIn 0.6s ease-out;
+}
+
+.event-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  animation: scaleIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ==================== EVENT HEADER ==================== */
+.event-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 32px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.event-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.event-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+  word-break: break-word;
+  position: relative;
+  z-index: 1;
+  animation: slideInLeft 0.5s ease-out;
+}
+
+.close-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(90deg);
+}
+
+/* ==================== EVENT CONTENT ==================== */
+.event-content {
+  padding: 32px;
+  animation: slideInLeft 0.6s ease-out 0.1s both;
+}
+
+/* ==================== EVENT INFO GROUP ==================== */
+.event-info-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+  padding-bottom: 32px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.info-item {
+  display: flex;
+  gap: 16px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.info-icon {
+  font-size: 28px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  animation: float 3s ease-in-out infinite;
+}
+
+.info-text {
+  flex: 1;
+}
+
+.info-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #94a3b8;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+}
+
+.info-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+  word-break: break-word;
+}
+
+/* ==================== EVENT DESCRIPTION ==================== */
+.event-description {
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid #e2e8f0;
+  animation: fadeIn 0.6s ease-out 0.2s both;
+}
+
+.description-title {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #667eea;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+}
+
+.description-text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #475569;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ==================== EVENT META ==================== */
+.event-meta {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  animation: slideInRight 0.5s ease-out;
+}
+
+.event-id {
+  background: #f0f4ff;
+  color: #667eea;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: "Courier New", monospace;
+  letter-spacing: 0.5px;
+}
+
+/* ==================== EVENT ACTIONS ==================== */
+.event-actions {
+  display: flex;
+  gap: 12px;
+  padding: 24px 32px;
+  background: #f8fafc;
+  border-top: 2px solid #e2e8f0;
+  animation: slideInRight 0.6s ease-out 0.2s both;
+}
+
+.event-actions .btn {
+  flex: 1;
+  justify-content: center;
+  padding: 12px 24px;
+  font-size: 14px;
+}
+
+.event-actions .btn-secondary {
+  background: white;
+  color: #667eea;
+  border: 2px solid #667eea;
+}
+
+.event-actions .btn-secondary:hover {
+  background: #667eea;
+  color: white;
+}
+
+.event-actions .btn-danger {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.event-actions .btn-danger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(239, 68, 68, 0.3);
+}
+
+/* ==================== NOT FOUND ==================== */
+.not-found {
+  background: white;
+  border-radius: 16px;
+  padding: 60px 40px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+  animation: scaleIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.not-found h2 {
+  font-size: 28px;
+  color: #1e293b;
+  margin-bottom: 12px;
+  animation: slideInLeft 0.5s ease-out;
+}
+
+.not-found p {
+  font-size: 16px;
+  color: #94a3b8;
+  margin-bottom: 32px;
+  animation: slideInRight 0.5s ease-out;
+}
+
+.back-link {
+  display: inline-block;
+  padding: 12px 32px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  animation: scaleIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.1s both;
+}
+
+.back-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 768px) {
+  .event-details-container {
+    padding: 20px 16px;
+  }
+
+  .event-header {
+    padding: 24px;
+    gap: 12px;
+  }
+
+  .event-title {
+    font-size: 22px;
+  }
+
+  .event-content {
+    padding: 24px;
+  }
+
+  .event-info-group {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+  }
+
+  .info-icon {
+    font-size: 24px;
+  }
+
+  .info-value {
+    font-size: 14px;
+  }
+
+  .event-actions {
+    flex-direction: column;
+    padding: 20px 24px;
+    gap: 10px;
+  }
+
+  .event-actions .btn {
+    padding: 10px 16px;
+  }
+
+  .not-found {
+    padding: 40px 24px;
+  }
+
+  .not-found h2 {
+    font-size: 22px;
+  }
+
+  .not-found p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .event-header {
+    padding: 20px;
+  }
+
+  .event-title {
+    font-size: 18px;
+  }
+
+  .close-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+
+  .event-content {
+    padding: 16px;
+  }
+
+  .info-icon {
+    font-size: 20px;
+  }
+
+  .info-label {
+    font-size: 11px;
+  }
+
+  .info-value {
+    font-size: 13px;
+  }
+
+  .description-text {
+    font-size: 13px;
+  }
+
+  .event-actions {
+    padding: 16px;
+  }
+}
